@@ -1,0 +1,6 @@
+config,mean macro-F1 (folds 0-2),seconds
+"{'max_features': 'sqrt', 'min_samples_leaf': 1, 'class_weight': None}",0.5844,275
+"{'max_features': 'sqrt', 'min_samples_leaf': 2, 'class_weight': None}",0.5789,266
+"{'max_features': 'sqrt', 'min_samples_leaf': 1, 'class_weight': 'balanced_subsample'}",0.6071,302
+"{'max_features': 0.5, 'min_samples_leaf': 1, 'class_weight': None}",0.6156,833
+"{'max_features': 0.5, 'min_samples_leaf': 2, 'class_weight': 'balanced_subsample'}",0.6342,863

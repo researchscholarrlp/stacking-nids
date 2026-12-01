@@ -1,0 +1,5 @@
+model,CV macro-F1,CV acc,test macro-F1,test acc
+XGBoost,0.9542,0.9993,0.5416,0.778
+RF,0.9537,0.9991,0.4953,0.763
+LR on XGB only,0.9498,0.9993,0.5325,0.7763
+Stack XGB+RF,0.9487,0.9993,0.5203,0.7741

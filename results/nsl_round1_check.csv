@@ -1,0 +1,7 @@
+setting,macro-F1 folds 0-2,"per-class F1 (DoS,Normal,Probe,R2L,U2R)",seconds
+XGB d8 no weights,0.9353,"[1.0, 0.999, 0.999, 0.983, 0.696]",258
+XGB d8 sqrt-balanced,0.9405,"[1.0, 0.999, 0.998, 0.985, 0.72]",266
+XGB d8 balanced,0.9462,"[1.0, 0.999, 0.999, 0.983, 0.75]",266
+"RF old (sqrt, leaf1, none)",0.9127,"[1.0, 0.999, 0.998, 0.978, 0.588]",124
+RF mf0.5 leaf3 bal_sub,0.9476,"[1.0, 0.999, 0.997, 0.98, 0.762]",399
+RF sqrt leaf1 bal_sub,0.9122,"[1.0, 0.999, 0.998, 0.976, 0.588]",134

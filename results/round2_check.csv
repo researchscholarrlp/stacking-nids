@@ -1,0 +1,9 @@
+setting,macro-F1 folds 0-2,seconds
+XGB d16 no weights,0.6217,97
+XGB d16 balanced weights,0.6256,99
+XGB d16 sqrt-balanced,0.6375,99
+RF mf0.7 leaf2 bal_sub,0.6346,1164
+RF mf0.5 leaf3 bal_sub,0.6387,835
+RF mf0.5 leaf2 balanced,0.6375,815
+RF mf0.5 leaf1 bal_sub,0.6259,882
+"RF mf0.5 leaf5 bal_sub (check, folds 0-2)",0.6327,
